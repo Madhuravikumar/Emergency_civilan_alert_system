@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+
+    <meta http-equiv="refresh" content="3">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0b0f1a;
+            color: white;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 30px;
+            background: #0f172a;
+        }
+
+        .logo span {
+            color: red;
+        }
+
+        .status {
+            color: #22c55e;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .alert-box {
+            padding: 20px;
+            border-radius: 10px;
+            background: rgba(255,0,0,0.1);
+            border: 1px solid red;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            50% {opacity: 0.5;}
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">CIVIL<span>ALERT</span></div>
+    <div class="status">● LIVE</div>
+</div>
+
+<div class="container">
+
+    {% if alert %}
+        <div class="alert-box">
+            🚨 {{ alert }}
+        </div>
+    {% else %}
+        <p>No alerts available</p>
+    {% endif %}
+
+</div>
+
+</body>
+</html>

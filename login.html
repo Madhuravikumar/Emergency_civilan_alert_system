@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CIVIL ALERT - Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0b0f1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+        }
+
+        .container {
+            background: #111827;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(255,0,0,0.4);
+        }
+
+        h2 span {
+            color: #ff1a1a;
+        }
+
+        select, button {
+            width: 220px;
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 6px;
+            border: none;
+        }
+
+        button {
+            background: #ff1a1a;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #cc0000;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>CIVIL<span>ALERT</span></h2>
+
+    <form action="/login" method="POST">
+        <select name="role" required>
+            <option value="admin">Admin</option>
+            <option value="user">User</option>
+        </select>
+        <br>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+</body>
+</html>
